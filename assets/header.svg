@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Washington Lourenço</title>
+  <desc id="desc">Desenvolvimento, produto e liderança. CEO e fundador do Vem Comigo. Diretor de Tecnologia no Grupo Roque. Caruaru, Brasil.</desc>
+  <rect x="1" y="1" width="1278" height="418" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M48 50H83" stroke="#c7e9a0" stroke-width="4"/>
+  <text x="100" y="56" fill="#8b949e" font-family="Consolas,monospace" font-size="16" letter-spacing="3">DEV-WASHINGTON / GITHUB</text>
+  <text x="48" y="166" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="89" font-weight="900" textLength="735" lengthAdjust="spacingAndGlyphs">WASHINGTON</text>
+  <text x="48" y="267" fill="none" stroke="#c9d1d9" stroke-width="1.5" font-family="Arial,Helvetica,sans-serif" font-size="103" font-weight="900" textLength="680" lengthAdjust="spacingAndGlyphs">LOURENÇO</text>
+  <path d="M862 105V292" stroke="#30363d" stroke-width="2"/>
+  <text x="912" y="122" fill="#8b949e" font-family="Consolas,monospace" font-size="13" letter-spacing="2">CEO &amp; FOUNDER</text>
+  <text x="912" y="153" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="600">Vem Comigo</text>
+  <text x="912" y="206" fill="#8b949e" font-family="Consolas,monospace" font-size="13" letter-spacing="1.5">DIRETOR DE TECNOLOGIA</text>
+  <text x="912" y="237" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="600">Grupo Roque</text>
+  <circle cx="919" cy="280" r="4" fill="#c7e9a0"/>
+  <text x="935" y="286" fill="#a5aeb9" font-family="Consolas,monospace" font-size="15">Caruaru · Brasil</text>
+  <path d="M48 331H1232" stroke="#30363d"/>
+  <text x="48" y="375" fill="#c9d1d9" font-family="Consolas,monospace" font-size="17" letter-spacing="1">DESENVOLVIMENTO / PRODUTO / LIDERANÇA</text>
+  <text x="1232" y="375" text-anchor="end" fill="#8b949e" font-family="Consolas,monospace" font-size="15">Sistemas aplicados ao negócio.</text>
+</svg>
