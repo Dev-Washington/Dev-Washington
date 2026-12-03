@@ -18,11 +18,11 @@ I'm studying **Systems Analysis and Development at UniFavip Wyden**. My work cov
 
 ## Technologies
 
-| Development | Data and tools |
-| :--- | :--- |
-| JavaScript · TypeScript · React · Next.js | PostgreSQL · Supabase · Prisma |
-| Node.js · Express · REST APIs | Git · GitHub · Vite |
-| HTML · CSS · PHP | MySQL · PowerShell |
+![Languages and technologies](assets/technologies.svg)
+
+![Languages in public repositories](assets/languages.en.svg)
+
+Distribution by code size reported by GitHub across selected active public repositories. Private repositories and forks are excluded; the icons show technologies I work with. [Data and calculation method](scripts/README.md).
 
 ## Featured projects
 
@@ -52,20 +52,27 @@ A public catalog with **13 kits and 394 components** for Claude Code. My work in
 
 ## More projects
 
-| Project | My work or contribution | Explore |
-| :--- | :--- | :--- |
-| **ALX** | Employee portal, communication, tasks and administrative workflows. | [Overview](PROJECTS.en.md#alx) |
-| **UNISERV** | Internal portal for communication, tasks and employee organization. | [Overview](PROJECTS.en.md#uniserv) |
-| **LiveShop Tools** | Internal document tools and workflow automation. | [Overview](PROJECTS.en.md#liveshop-tools) |
-| **EcoControl** | Front-end for logistics and operations at Agreste Construções. | [Code](https://github.com/Dev-Washington/EcoControl-Agreste-Construcoes) |
-| **LiveShop Turbo** | Institutional website and blog in Portuguese, Spanish and English. | [Code](https://github.com/Dev-Washington/landing-page-liveshopturbo) |
-| **Live que Vende** | Visual prototype of merchant and customer live-commerce journeys. | [Code](https://github.com/Dev-Washington/prototipagem-do-live-que-vende) |
-| **Studio Senior** | Online appointment booking for a barbershop. | [Overview](PROJECTS.en.md#studio-senior) |
-| **Jonh Silva Academy** | Landing page, link page and course-platform foundation. | [Overview](PROJECTS.en.md#jonh-silva-academy) |
-| **LOURENÇO POS** | Point of sale, inventory, customers and financial management. | [Overview](PROJECTS.en.md#lourenco-pdv) |
-| **Barbearia Rocha** | Appointment, service and customer management. | [Code](https://github.com/Dev-Washington/BARBEARIA_ROCHA) |
+| Project                | My work or contribution                                                            | Explore                                                                  |
+| :--------------------- | :--------------------------------------------------------------------------------- | :----------------------------------------------------------------------- |
+| **ALX**                | Employee portal, communication, tasks and administrative workflows.                | [Overview](PROJECTS.en.md#alx)                                           |
+| **UNISERV**            | Solutions for the cooperative in development, with new features still to be built. | [Overview](PROJECTS.en.md#uniserv)                                       |
+| **LiveShop Tools**     | Internal document tools and workflow automation.                                   | [Overview](PROJECTS.en.md#liveshop-tools)                                |
+| **EcoControl**         | Front-end for logistics and operations at Agreste Construções.                     | [Code](https://github.com/Dev-Washington/EcoControl-Agreste-Construcoes) |
+| **LiveShop Turbo**     | Institutional website and blog in Portuguese, Spanish and English.                 | [Code](https://github.com/Dev-Washington/landing-page-liveshopturbo)     |
+| **Live que Vende**     | Visual prototype of merchant and customer live-commerce journeys.                  | [Code](https://github.com/Dev-Washington/prototipagem-do-live-que-vende) |
+| **Studio Senior**      | Online appointment booking for a barbershop.                                       | [Overview](PROJECTS.en.md#studio-senior)                                 |
+| **Jonh Silva Academy** | Landing page, link page and course-platform foundation.                            | [Overview](PROJECTS.en.md#jonh-silva-academy)                            |
+| **LOURENÇO POS**       | Point of sale, inventory, customers and financial management.                      | [Overview](PROJECTS.en.md#lourenco-pdv)                                  |
+| **Barbearia Rocha**    | Appointment, service and customer management.                                      | [Code](https://github.com/Dev-Washington/BARBEARIA_ROCHA)                |
 
 **[Explore the complete catalog →](PROJECTS.en.md)** — also includes Vem Gestão, the Grupo Fluxy / LiveShop CRM, the EMPRESA TECH TESTE demo, Duna Tech and my personal portfolio.
+
+## Education and training
+
+- **UniFavip Wyden** — Systems Analysis and Development, in progress (2025–2027).
+- **SENAI Aripuanã** — Computer Operation, Networks, Hardware and Industrial Computing; Administration and HR (160h); Specialized Intermediate Excel.
+- **Curso em Vídeo** — HTML5 and CSS3, Module 1.
+- **Santander Open Academy** — Leadership for a Digital World; Effective Communication; Leadership; Critical Thinking & Problem Solving; Project Management and Agile Methods Fundamentals.
 
 ## How I work
 

@@ -1,0 +1,74 @@
+{
+  "updated": "2026-12-02",
+  "scope": "public, owned, active repositories; excludes forks, the profile repository and repositories selected for removal",
+  "repositories": [
+    {
+      "name": "BARBEARIA_ROCHA",
+      "languages": {
+        "JavaScript": 67301,
+        "HTML": 54119,
+        "PHP": 25534,
+        "CSS": 17421
+      }
+    },
+    {
+      "name": "biblioteca-skill-lourenco",
+      "languages": {
+        "HTML": 54575,
+        "JavaScript": 48471,
+        "CSS": 24825,
+        "Python": 5670
+      }
+    },
+    {
+      "name": "EcoControl-Agreste-Construcoes",
+      "languages": {
+        "JavaScript": 967415,
+        "HTML": 491844,
+        "CSS": 327649
+      }
+    },
+    {
+      "name": "empresa-tech-teste",
+      "languages": {
+        "JavaScript": 158359,
+        "CSS": 57830,
+        "HTML": 22270
+      }
+    },
+    {
+      "name": "landing-page-liveshopturbo",
+      "languages": {
+        "HTML": 81428,
+        "JavaScript": 52821,
+        "CSS": 42400
+      }
+    },
+    {
+      "name": "Portifolio-Lourenco",
+      "languages": {
+        "JavaScript": 36444,
+        "HTML": 31673,
+        "CSS": 19123,
+        "Hack": 16395
+      }
+    },
+    {
+      "name": "prototipagem-do-live-que-vende",
+      "languages": {
+        "CSS": 127088,
+        "HTML": 96671,
+        "JavaScript": 65497
+      }
+    }
+  ],
+  "totalBytes": 2892823,
+  "languages": {
+    "JavaScript": 1396308,
+    "HTML": 832580,
+    "PHP": 25534,
+    "CSS": 616336,
+    "Python": 5670,
+    "Hack": 16395
+  }
+}

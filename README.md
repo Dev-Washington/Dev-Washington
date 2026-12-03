@@ -18,11 +18,11 @@ Curso **Análise e Desenvolvimento de Sistemas na UniFavip Wyden**. Trabalho com
 
 ## Tecnologias
 
-| Desenvolvimento | Dados e ferramentas |
-| :--- | :--- |
-| JavaScript · TypeScript · React · Next.js | PostgreSQL · Supabase · Prisma |
-| Node.js · Express · APIs REST | Git · GitHub · Vite |
-| HTML · CSS · PHP | MySQL · PowerShell |
+![Linguagens e tecnologias](assets/technologies.svg)
+
+![Linguagens nos repositórios públicos](assets/languages.svg)
+
+Distribuição pelo tamanho do código informado pelo GitHub nos repositórios públicos ativos selecionados. Projetos privados e forks ficam fora do gráfico; os ícones mostram as tecnologias com que trabalho. [Dados e critério de cálculo](scripts/README.md).
 
 ## Projetos em destaque
 
@@ -52,20 +52,27 @@ Catálogo público com **13 kits e 394 componentes** para o Claude Code. Meu tra
 
 ## Outros projetos
 
-| Projeto | O que construí ou em que atuei | Acesso |
-| :--- | :--- | :--- |
-| **ALX** | Portal do colaborador, comunicação, tarefas e rotinas administrativas. | [Resumo](PROJECTS.md#alx) |
-| **UNISERV** | Portal interno para comunicação, tarefas e organização de colaboradores. | [Resumo](PROJECTS.md#uniserv) |
-| **LiveShop Tools** | Ferramentas e automações para documentos e rotinas internas. | [Resumo](PROJECTS.md#liveshop-tools) |
-| **EcoControl** | Front-end de gestão logística e operacional para a Agreste Construções. | [Código](https://github.com/Dev-Washington/EcoControl-Agreste-Construcoes) |
-| **LiveShop Turbo** | Site institucional e blog com versões em português, espanhol e inglês. | [Código](https://github.com/Dev-Washington/landing-page-liveshopturbo) |
-| **Live que Vende** | Protótipo visual das jornadas de lojistas e clientes em live commerce. | [Código](https://github.com/Dev-Washington/prototipagem-do-live-que-vende) |
-| **Studio Senior** | Experiência de agendamento online para barbearia. | [Resumo](PROJECTS.md#studio-senior) |
-| **Jonh Silva Academy** | Landing page, página de links e base da plataforma de cursos. | [Resumo](PROJECTS.md#jonh-silva-academy) |
-| **LOURENÇO PDV** | Frente de caixa e gestão de estoque, clientes e financeiro. | [Resumo](PROJECTS.md#lourenco-pdv) |
-| **Barbearia Rocha** | Sistema de agendamento e gestão de serviços e clientes. | [Código](https://github.com/Dev-Washington/BARBEARIA_ROCHA) |
+| Projeto                | O que construí ou em que atuei                                                           | Acesso                                                                     |
+| :--------------------- | :--------------------------------------------------------------------------------------- | :------------------------------------------------------------------------- |
+| **ALX**                | Portal do colaborador, comunicação, tarefas e rotinas administrativas.                   | [Resumo](PROJECTS.md#alx)                                                  |
+| **UNISERV**            | Soluções para a cooperativa em desenvolvimento; novas funcionalidades ainda a construir. | [Resumo](PROJECTS.md#uniserv)                                              |
+| **LiveShop Tools**     | Ferramentas e automações para documentos e rotinas internas.                             | [Resumo](PROJECTS.md#liveshop-tools)                                       |
+| **EcoControl**         | Front-end de gestão logística e operacional para a Agreste Construções.                  | [Código](https://github.com/Dev-Washington/EcoControl-Agreste-Construcoes) |
+| **LiveShop Turbo**     | Site institucional e blog com versões em português, espanhol e inglês.                   | [Código](https://github.com/Dev-Washington/landing-page-liveshopturbo)     |
+| **Live que Vende**     | Protótipo visual das jornadas de lojistas e clientes em live commerce.                   | [Código](https://github.com/Dev-Washington/prototipagem-do-live-que-vende) |
+| **Studio Senior**      | Experiência de agendamento online para barbearia.                                        | [Resumo](PROJECTS.md#studio-senior)                                        |
+| **Jonh Silva Academy** | Landing page, página de links e base da plataforma de cursos.                            | [Resumo](PROJECTS.md#jonh-silva-academy)                                   |
+| **LOURENÇO PDV**       | Frente de caixa e gestão de estoque, clientes e financeiro.                              | [Resumo](PROJECTS.md#lourenco-pdv)                                         |
+| **Barbearia Rocha**    | Sistema de agendamento e gestão de serviços e clientes.                                  | [Código](https://github.com/Dev-Washington/BARBEARIA_ROCHA)                |
 
 **[Ver o catálogo completo →](PROJECTS.md)** — inclui o Vem Gestão, CRM Grupo Fluxy / LiveShop, demonstração EMPRESA TECH TESTE, Duna Tech e portfólio pessoal.
+
+## Formações
+
+- **UniFavip Wyden** — Análise e Desenvolvimento de Sistemas, em andamento (2025–2027).
+- **SENAI Aripuanã** — Operador de Computador, Redes, Hardware e Informática Industrial; Administração e RH (160h); Excel Intermediário Especializado.
+- **Curso em Vídeo** — HTML5 e CSS3, Módulo 1.
+- **Santander Open Academy** — Liderança para um Mundo Digital; Comunicação Efetiva; Liderança; Pensamento Crítico & Resolução de Problemas; Gestão de Projetos e Fundamentos de Métodos Agile.
 
 ## Como trabalho
 

@@ -7,6 +7,7 @@ A selection of projects I work on or have contributed to, including work held in
 ## Corporate systems and deliveries
 
 <a id="cls"></a>
+
 ### CLS — integrated management system
 
 **Completed and in operational use. Private code.**
@@ -16,6 +17,7 @@ A system supporting operational, administrative and financial workflows at CLS. 
 **My role:** development and implementation, understanding operational requirements and working with managers and teams as Technology Director at Grupo Roque.
 
 <a id="ponto-digital-cls"></a>
+
 ### CLS — digital employee time tracking
 
 **Companion solution in operational use. Private code.**
@@ -25,6 +27,7 @@ A tool supporting employees' working-time records, complementing the CLS system 
 **My role:** developing the solution as part of the technology work delivered for CLS.
 
 <a id="agr-farma"></a>
+
 ### AGR FARMA — management system
 
 **Corporate project. Private code.**
@@ -34,6 +37,7 @@ Purchasing, inventory by batch and expiry date, sales, financial workflows and f
 **My role:** system development and improvements, requirements analysis and prioritization with the business.
 
 <a id="alx"></a>
+
 ### ALX — employee portal
 
 **Corporate project. Private code.**
@@ -43,15 +47,17 @@ A portal for internal communication, tasks, documents and administrative routine
 **My role:** portal implementation and improvements, connecting business needs to the features used by the teams.
 
 <a id="uniserv"></a>
-### UNISERV — employee portal
 
-**Corporate project. Private code.**
+### UNISERV — solutions for the cooperative
 
-An internal portal with announcements, tasks, a calendar and employee-information organization.
+**In development. Private code.**
 
-**My role:** developing and adapting the experience to the cooperative's workflows.
+A project with new features still to be built to support the cooperative’s workflows. Completion will be updated after delivery.
+
+**My role:** planning and developing solutions based on the cooperative’s needs.
 
 <a id="liveshop-tools"></a>
+
 ### LiveShop Tools — internal tools and automation
 
 **Corporate delivery. Private code.**
@@ -61,6 +67,7 @@ A platform bringing together documents, tools, scripts and operational routines 
 **My role:** developing the platform and automating activities previously performed manually.
 
 <a id="crm-grupo-fluxy"></a>
+
 ### Grupo Fluxy / LiveShop — CRM
 
 **Corporate project. Private code.**
@@ -70,6 +77,7 @@ Customer, contact and contract management, with tools for following customer por
 **My role:** developing features and interfaces that support the operation.
 
 <a id="ecocontrol"></a>
+
 ### EcoControl — Agreste Construções
 
 **Front-end delivery. Public repository.**
@@ -81,6 +89,7 @@ A logistics and operations platform with interfaces for fleet, maintenance, rout
 [Repository](https://github.com/Dev-Washington/EcoControl-Agreste-Construcoes)
 
 <a id="studio-senior"></a>
+
 ### Studio Senior — online appointments
 
 **Client project. Private code.**
@@ -90,6 +99,7 @@ A barbershop booking experience covering services, available times and reservati
 **My role:** developing the booking experience and integrating availability rules.
 
 <a id="lourenco-pdv"></a>
+
 ### LOURENÇO — point of sale
 
 **Retail system. Private code.**
@@ -99,6 +109,7 @@ Point of sale and management for LOURENÇO Sport Fine, covering inventory, custo
 **My role:** developing interfaces and features to support the store's operation.
 
 <a id="barbearia-rocha"></a>
+
 ### Barbearia Rocha — appointments and management
 
 **Public repository.**
@@ -112,6 +123,7 @@ A barbershop system for appointments, customers, services and financial tracking
 ## Products and platforms in development
 
 <a id="vem-comigo"></a>
+
 ### Vem Comigo — sports and social app
 
 **In development. Private code.**
@@ -121,6 +133,7 @@ A product focused on sports, community and sports meetups. Work covers user jour
 **My role:** CEO and founder; product definition, prioritization, development coordination and technical contribution. This describes the product direction without presenting planned features as delivered.
 
 <a id="vem-gestao"></a>
+
 ### Vem Gestão — internal administration
 
 **In development, delivered by module. Private code.**
@@ -130,6 +143,7 @@ A system supporting Vem Comigo's internal management and team organization, with
 **My role:** defining workflows and developing the management platform.
 
 <a id="jonh-silva-academy"></a>
+
 ### Jonh Silva Academy — digital ecosystem
 
 **Web deliveries and a course platform in development. Private code.**
@@ -145,6 +159,7 @@ Three related projects:
 ## Prototypes and demos
 
 <a id="live-que-vende"></a>
+
 ### Live que Vende — visual prototype
 
 **Demonstration prototype. Public repository.**
@@ -156,6 +171,7 @@ A presentation of merchant and customer journeys in a live-commerce experience, 
 [Repository](https://github.com/Dev-Washington/prototipagem-do-live-que-vende)
 
 <a id="empresa-tech-teste"></a>
+
 ### EMPRESA TECH TESTE — CRM demo
 
 **Public demonstration using fictional data.**
@@ -169,6 +185,7 @@ A demonstration of an operational and commercial CRM. Demo data stays in the bro
 ## Tools and websites
 
 <a id="catalogo-lsk"></a>
+
 ### LSK Catalog — Claude Code tools and skills
 
 **Public catalog.**
@@ -180,6 +197,7 @@ Distribution of 13 kits and 394 components, including skills, agents, commands a
 [Catalog](https://biblioteca-skill-lourenco.vercel.app/) · [Repository](https://github.com/Dev-Washington/biblioteca-skill-lourenco)
 
 <a id="liveshop-site"></a>
+
 ### LiveShop Turbo — institutional website and blog
 
 **Published website. Public repository.**
@@ -191,6 +209,7 @@ A website and blog presenting the company and its services in Portuguese, Spanis
 [Website](https://www.liveshopturbo.com.br/) · [Repository](https://github.com/Dev-Washington/landing-page-liveshopturbo)
 
 <a id="duna-tech"></a>
+
 ### Duna Tech — technology solutions
 
 **Public website.**
@@ -202,6 +221,7 @@ A landing page presenting technology services and projects.
 [Website](https://dev-washington.github.io/duna-tech/) · [Repository](https://github.com/Dev-Washington/duna-tech)
 
 <a id="portfolio"></a>
+
 ### Portfólio Lourenço — professional portfolio
 
 **Published website. Public repository.**

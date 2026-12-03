@@ -7,6 +7,7 @@ Uma seleção dos projetos em que atuo ou atuei, incluindo trabalhos em reposit�
 ## Sistemas corporativos e entregas
 
 <a id="cls"></a>
+
 ### CLS — sistema de gestão integrada
 
 **Situação: concluído e em operação. Código privado.**
@@ -16,6 +17,7 @@ Sistema para apoiar a gestão operacional, administrativa e financeira da CLS. R
 **Minha atuação:** desenvolvimento e implantação da solução, levantamento das necessidades da operação e alinhamento com gestores e equipes, na direção de tecnologia do Grupo Roque.
 
 <a id="ponto-digital-cls"></a>
+
 ### CLS — ponto digital
 
 **Situação: complemento em operação. Código privado.**
@@ -25,6 +27,7 @@ Ferramenta que complementa o sistema da CLS e apoia o registro da jornada dos co
 **Minha atuação:** desenvolvimento da solução como parte das entregas de tecnologia para a CLS.
 
 <a id="agr-farma"></a>
+
 ### AGR FARMA — sistema de gestão
 
 **Projeto corporativo. Código privado.**
@@ -34,6 +37,7 @@ Gestão de compras, estoque por lote e validade, vendas, financeiro e processos 
 **Minha atuação:** desenvolvimento e evolução do sistema, entendimento de requisitos e priorização de necessidades junto ao negócio.
 
 <a id="alx"></a>
+
 ### ALX — portal do colaborador
 
 **Projeto corporativo. Código privado.**
@@ -43,15 +47,17 @@ Portal para comunicação interna, tarefas, documentos e rotinas administrativas
 **Minha atuação:** implantação e evolução do portal, conectando as necessidades das áreas às funcionalidades utilizadas pelas equipes.
 
 <a id="uniserv"></a>
-### UNISERV — portal do colaborador
 
-**Projeto corporativo. Código privado.**
+### UNISERV — soluções para a cooperativa
 
-Portal interno com comunicados, tarefas, calendário e organização de informações dos colaboradores.
+**Em desenvolvimento. Código privado.**
 
-**Minha atuação:** desenvolvimento e adaptação da experiência às rotinas da cooperativa.
+Projeto com novas funcionalidades ainda a construir para apoiar as rotinas da cooperativa. A conclusão será atualizada após a entrega.
+
+**Minha atuação:** planejamento e desenvolvimento de soluções conforme as necessidades da cooperativa.
 
 <a id="liveshop-tools"></a>
+
 ### LiveShop Tools — ferramentas e automações internas
 
 **Entrega corporativa. Código privado.**
@@ -61,6 +67,7 @@ Plataforma para reunir documentos, ferramentas, scripts e rotinas operacionais u
 **Minha atuação:** desenvolvimento da plataforma e automação de atividades que dependiam de execução manual.
 
 <a id="crm-grupo-fluxy"></a>
+
 ### Grupo Fluxy / LiveShop — CRM
 
 **Projeto corporativo. Código privado.**
@@ -70,6 +77,7 @@ Sistema de relacionamento com clientes, contatos, contratos e acompanhamento de 
 **Minha atuação:** desenvolvimento de funcionalidades e interfaces para apoiar a gestão da operação.
 
 <a id="ecocontrol"></a>
+
 ### EcoControl — Agreste Construções
 
 **Entrega de front-end. Repositório público.**
@@ -81,6 +89,7 @@ Plataforma de gestão logística e operacional com interfaces para frota, manute
 [Ver repositório](https://github.com/Dev-Washington/EcoControl-Agreste-Construcoes)
 
 <a id="studio-senior"></a>
+
 ### Studio Senior — agendamento online
 
 **Projeto para cliente. Código privado.**
@@ -90,6 +99,7 @@ Experiência de agendamento para barbearia, com apresentação de serviços, esc
 **Minha atuação:** desenvolvimento da experiência de agendamento e integração com as regras de disponibilidade.
 
 <a id="lourenco-pdv"></a>
+
 ### LOURENÇO — sistema PDV
 
 **Sistema de varejo. Código privado.**
@@ -99,6 +109,7 @@ Frente de caixa e gestão para a LOURENÇO Sport Fine, com estoque, clientes e r
 **Minha atuação:** desenvolvimento de interfaces e funcionalidades para acompanhar a operação da loja.
 
 <a id="barbearia-rocha"></a>
+
 ### Barbearia Rocha — agendamento e gestão
 
 **Repositório público.**
@@ -112,6 +123,7 @@ Sistema de agendamento, clientes, serviços e acompanhamento financeiro para bar
 ## Produtos e plataformas em desenvolvimento
 
 <a id="vem-comigo"></a>
+
 ### Vem Comigo — aplicativo esportivo e social
 
 **Em desenvolvimento. Código privado.**
@@ -121,6 +133,7 @@ Produto voltado a esporte, comunidade e encontros esportivos. O trabalho reúne 
 **Minha atuação:** CEO e fundador; definição do produto, organização das prioridades, coordenação do desenvolvimento e participação técnica. A apresentação descreve a proposta do produto, sem tratar funcionalidades planejadas como entregues.
 
 <a id="vem-gestao"></a>
+
 ### Vem Gestão — administração interna
 
 **Em desenvolvimento, com entregas por módulo. Código privado.**
@@ -130,6 +143,7 @@ Sistema de apoio à gestão interna do Vem Comigo e à organização da equipe. 
 **Minha atuação:** definição dos fluxos e desenvolvimento da plataforma de gestão.
 
 <a id="jonh-silva-academy"></a>
+
 ### Jonh Silva Academy — ecossistema digital
 
 **Entregas web e plataforma de cursos em desenvolvimento. Código privado.**
@@ -145,6 +159,7 @@ Três frentes reunidas neste caso:
 ## Protótipos e demonstrações
 
 <a id="live-que-vende"></a>
+
 ### Live que Vende — protótipo visual
 
 **Protótipo demonstrativo. Repositório público.**
@@ -156,6 +171,7 @@ Apresentação das jornadas do lojista e do cliente em uma experiência de live 
 [Ver repositório](https://github.com/Dev-Washington/prototipagem-do-live-que-vende)
 
 <a id="empresa-tech-teste"></a>
+
 ### EMPRESA TECH TESTE — demonstração de CRM
 
 **Demonstração pública com dados fictícios.**
@@ -169,6 +185,7 @@ Versão demonstrativa de um CRM operacional e comercial. Os dados usados na demo
 ## Ferramentas e presença digital
 
 <a id="catalogo-lsk"></a>
+
 ### Catálogo LSK — skills e ferramentas para Claude Code
 
 **Catálogo público.**
@@ -180,6 +197,7 @@ Distribuição de 13 kits com 394 componentes, incluindo skills, agents, comando
 [Acessar catálogo](https://biblioteca-skill-lourenco.vercel.app/) · [Ver repositório](https://github.com/Dev-Washington/biblioteca-skill-lourenco)
 
 <a id="liveshop-site"></a>
+
 ### LiveShop Turbo — site institucional e blog
 
 **Site publicado. Repositório público.**
@@ -191,6 +209,7 @@ Site institucional e blog para apresentar a empresa e seus serviços, com versõ
 [Visitar site](https://www.liveshopturbo.com.br/) · [Ver repositório](https://github.com/Dev-Washington/landing-page-liveshopturbo)
 
 <a id="duna-tech"></a>
+
 ### Duna Tech — apresentação de soluções
 
 **Página pública.**
@@ -202,6 +221,7 @@ Landing page para apresentar serviços e projetos de tecnologia.
 [Visitar página](https://dev-washington.github.io/duna-tech/) · [Ver repositório](https://github.com/Dev-Washington/duna-tech)
 
 <a id="portfolio"></a>
+
 ### Portfólio Lourenço — apresentação profissional
 
 **Site publicado. Repositório público.**
